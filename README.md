@@ -1,5 +1,11 @@
 # Lantern Lane — Spot the Difference
 
+[![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/aimoranran/spot-the-difference-lantern-lane/rank.svg)
+![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/aimoranran/spot-the-difference-lantern-lane/reward.svg)
+
+Entry for [make.fun bounty](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400).
+
 A cozy spot-the-difference game. Three hand-drawn scenes, seven hidden
 changes in each, one ticking clock.
 
